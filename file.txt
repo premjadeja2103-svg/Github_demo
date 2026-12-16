@@ -11,3 +11,4 @@ THIS LINE ADD AFTER C1 CREATING BRANCH AND ADDED BY ANOTHER DEVELOPER (IN MASTER
 we are in c1 branch.
 now one more time we edit or add some data in c1 branch.
 >>>>>>> c1
+just want to write a tag into terminal or editor.
