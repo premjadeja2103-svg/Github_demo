@@ -6,3 +6,4 @@ in b1 branch we create some version.
 NOW WE GO FOR NEXT PART OF MERGE (IN MASTER).
 IN THIS WE HANDLE MERGE CONFLICT.
 we are in c1 branch.
+now one more time we edit or add some data in c1 branch.
